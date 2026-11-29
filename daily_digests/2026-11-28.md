@@ -2,31 +2,27 @@
 
 ## HF Daily Papers (Trending)
 - **[PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](https://huggingface.co/papers/2604.05018)**  
-  ⬆ 20 upvotes — Synthesizing unstructured research materials into manuscripts is an essential yet under-explored challenge in AI-driven scientific discovery. Existing autonomous writers are rigidly coupled to specific experimental pipelines, and produce superficial literature reviews. We introduce PaperOrchestra, a
-- **[Unlimited OCR Works](https://huggingface.co/papers/2606.23050)**  
-  ⬆ 112 upvotes — Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage the prior distribution of language, leading to improved OCR performance. However,
+  ⬆ 21 upvotes — Synthesizing unstructured research materials into manuscripts is an essential yet under-explored challenge in AI-driven scientific discovery. Existing autonomous writers are rigidly coupled to specific experimental pipelines, and produce superficial literature reviews. We introduce PaperOrchestra, a
 - **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
-  ⬆ 73 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
+  ⬆ 74 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
 - **[OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232)**  
-  ⬆ 104 upvotes — Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span mu
+  ⬆ 114 upvotes — Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span mu
+- **[Unlimited OCR Works](https://huggingface.co/papers/2606.23050)**  
+  ⬆ 113 upvotes — Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage the prior distribution of language, leading to improved OCR performance. However,
 - **[InCoder-32B: Code Foundation Model for Industrial Scenarios](https://huggingface.co/papers/2603.16790)**  
-  ⬆ 170 upvotes — Recent code large language models have achieved remarkable progress on general programming tasks. Nevertheless, their performance degrades significantly in industrial scenarios that require reasoning about hardware semantics, specialized language constructs, and strict resource constraints. To addre
+  ⬆ 171 upvotes — Recent code large language models have achieved remarkable progress on general programming tasks. Nevertheless, their performance degrades significantly in industrial scenarios that require reasoning about hardware semantics, specialized language constructs, and strict resource constraints. To addre
 - **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**  
-  ⬆ 168 upvotes — Significant progress has been made in automated problem-solving using
+  ⬆ 169 upvotes — Significant progress has been made in automated problem-solving using
 societies of agents powered by large language models (LLMs). In finance,
 efforts have largely focused on single-agent systems handling specific tasks or
 multi-agent frameworks independently gathering data. However, the multi-agent
 - **[Efficient Memory Management for Large Language Model Serving with
   PagedAttention](https://huggingface.co/papers/2309.06180)**  
-  ⬆ 77 upvotes — High throughput serving of large language models (LLMs) requires batching
+  ⬆ 78 upvotes — High throughput serving of large language models (LLMs) requires batching
 sufficiently many requests at a time. However, existing systems struggle
 because the key-value cache (KV cache) memory for each request is huge and
 grows and shrinks dynamically. When managed inefficiently, this memory can be
 
-- **[Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://huggingface.co/papers/2611.26603)**  
-  ⬆ 41 upvotes — We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-fra
-- **[Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent](https://huggingface.co/papers/2611.18397)**  
-  ⬆ 170 upvotes — We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D gr
 - **[OpenDevin: An Open Platform for AI Software Developers as Generalist
   Agents](https://huggingface.co/papers/2407.16741)**  
   ⬆ 87 upvotes — Software is one of the most powerful tools that we humans have at our
@@ -34,6 +30,10 @@ disposal; it allows a skilled programmer to interact with the world in complex
 and profound ways. At the same time, thanks to improvements in large language
 models (LLMs), there has also been a rapid development in AI agents that
 
+- **[ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration](https://huggingface.co/papers/2605.03042)**  
+  ⬆ 158 upvotes — This report describes ARIS (Auto-Research-in-sleep), an open-source research harness for autonomous research, including its architecture, assurance mechanisms, and early deployment experience. The performance of agent systems built on LLMs depends on both the model weights and the harness around the
+- **[Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent](https://huggingface.co/papers/2611.18397)**  
+  ⬆ 171 upvotes — We introduce Gamer, a generalist agent framework built for long-horizon tasks in complex interactive environments. Its end-to-end architecture combines perception, memory management, and multi-step reasoning. A shared training and deployment pipeline supports interaction with both conventional 2D gr
 
 ## HF Daily Papers (Today, by Upvotes)
 - **[No papers indexed yet for 2026-11-28 (HF submissions can lag up to 14 days behind arXiv)]()**  
@@ -127,13 +127,15 @@ models (LLMs), there has also been a rapid development in AI agents that
 
 ## GitHub Trending (AI, new repos)
 - **[Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)**  
-  ★ 776 — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.
+  ★ 1116 — Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.
 - **[mvplab-ai/agentdream](https://github.com/mvplab-ai/agentdream)**  
-  ★ 19 — Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.
+  ★ 24 — Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.
 - **[R3DRUN3/reconai](https://github.com/R3DRUN3/reconai)**  
-  ★ 14 — AI that knocks on your own front door 🛰️
+  ★ 13 — AI that knocks on your own front door 🛰️
 - **[zhou2040321-prog/free-ai-api](https://github.com/zhou2040321-prog/free-ai-api)**  
-  ★ 7 — Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口
+  ★ 10 — Free AI API | 公益AI开发者测试平台 | 每日不限量 | 无充值入口
+- **[4ditya-sharma/job-radar](https://github.com/4ditya-sharma/job-radar)**  
+  ★ 9 — Internships & fresher tech roles in India + remote, updated every morning
 - **[fluyeporlaweb/ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools)**  
   ★ 7 — Curated directory of open-source AI tools for marketing and agents: MCP servers, skills, SDKs and workflows for Claude, Cursor, Windsurf and any MCP-compatible agent. Maintained by fluyeporlaweb.
 - **[BlankEngineers/Clyffe](https://github.com/BlankEngineers/Clyffe)**  
@@ -142,7 +144,5 @@ models (LLMs), there has also been a rapid development in AI agents that
   ★ 5 — A factory of Claude Code agents, supervised by an orchestrating AI and steered by you.
 - **[pathbit/AgentModelKit](https://github.com/pathbit/AgentModelKit)**  
   ★ 4 — Repositório que configura provedores de modelos de IA nas ferramentas utilizadas em dispositivos locais e remotos.
-- **[RadLamine/ClaudGPT](https://github.com/RadLamine/ClaudGPT)**  
-  ★ 3 — Open-source AI-powered Telegram bot for AI chat, image generation, document processing, code analysis, and voice interaction.
-- **[janvikamilla/Pair-Programming-Project](https://github.com/janvikamilla/Pair-Programming-Project)**  
-  ★ 3 — A Python-based Robot Apocalypse survival simulator featuring 15 interactive game modules, AI enemies, boss battles, missions and survival challenges.
+- **[Arkaya-Labs/Larch](https://github.com/Arkaya-Labs/Larch)**  
+  ★ 3 — Fast local LLM inference on your own GPU, built to handle many chats and agent tasks at once without slowing to a crawl. Runs on NVIDIA, AMD and Apple silicon, with a desktop app, long-document chat a
