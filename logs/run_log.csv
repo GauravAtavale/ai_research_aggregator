@@ -579,3 +579,9 @@ timestamp_utc,source,status,item_count,error
 2026-11-30 04:51:05 UTC,Reddit,failed,1,403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day
 2026-11-30 04:51:05 UTC,Lab Blogs,ok,25,partial failures: Perplexity (Discover Daily podcast): object has no attribute 'link'
 2026-11-30 04:51:05 UTC,GitHub Trending,ok,10,
+2026-12-01 12:42:47 UTC,HF Daily Papers,ok,20,
+2026-12-01 12:42:47 UTC,arXiv,ok,10,
+2026-12-01 12:42:47 UTC,Hacker News,empty,0,
+2026-12-01 12:42:47 UTC,Reddit,failed,1,403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day
+2026-12-01 12:42:47 UTC,Lab Blogs,ok,25,partial failures: Perplexity (Discover Daily podcast): object has no attribute 'link'
+2026-12-01 12:42:47 UTC,GitHub Trending,ok,10,
