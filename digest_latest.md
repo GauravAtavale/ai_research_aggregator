@@ -1,60 +1,65 @@
-# AI Research Digest — 2026-12-05
+# AI Research Digest — 2026-12-06
 
 ## HF Daily Papers (Trending)
 - **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**  
-  ⬆ 183 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
+  ⬆ 186 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
 - **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**  
-  ⬆ 176 upvotes — Significant progress has been made in automated problem-solving using
+  ⬆ 177 upvotes — Significant progress has been made in automated problem-solving using
 societies of agents powered by large language models (LLMs). In finance,
 efforts have largely focused on single-agent systems handling specific tasks or
 multi-agent frameworks independently gathering data. However, the multi-agent
 - **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
   ⬆ 82 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
 - **[The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction](https://huggingface.co/papers/2609.18063)**  
-  ⬆ 36 upvotes — Mixture-of-experts (MoE) inference on consumer hardware is bounded by weight memory: a 35B-class model is 19.5GB at 4-bit, and sparsity shrinks the compute per token, not the bytes that must be held. Naive offloading to SSD does not help on its own, because layer N+1's experts must be chosen before 
-- **[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)**  
-  ⬆ 16 upvotes — PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral
+  ⬆ 37 upvotes — Mixture-of-experts (MoE) inference on consumer hardware is bounded by weight memory: a 35B-class model is 19.5GB at 4-bit, and sparsity shrinks the compute per token, not the bytes that must be held. Naive offloading to SSD does not help on its own, because layer N+1's experts must be chosen before 
+- **[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)**  
+  ⬆ 12 upvotes — We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. To
 - **[Efficient Memory Management for Large Language Model Serving with
   PagedAttention](https://huggingface.co/papers/2309.06180)**  
-  ⬆ 79 upvotes — High throughput serving of large language models (LLMs) requires batching
+  ⬆ 80 upvotes — High throughput serving of large language models (LLMs) requires batching
 sufficiently many requests at a time. However, existing systems struggle
 because the key-value cache (KV cache) memory for each request is huge and
 grows and shrinks dynamically. When managed inefficiently, this memory can be
 
-- **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://huggingface.co/papers/2612.02557)**  
-  ⬆ 48 upvotes — We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spa
+- **[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)**  
+  ⬆ 17 upvotes — PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral
 - **[PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](https://huggingface.co/papers/2604.05018)**  
   ⬆ 27 upvotes — Synthesizing unstructured research materials into manuscripts is an essential yet under-explored challenge in AI-driven scientific discovery. Existing autonomous writers are rigidly coupled to specific experimental pipelines, and produce superficial literature reviews. We introduce PaperOrchestra, a
+- **[OpenDevin: An Open Platform for AI Software Developers as Generalist
+  Agents](https://huggingface.co/papers/2407.16741)**  
+  ⬆ 88 upvotes — Software is one of the most powerful tools that we humans have at our
+disposal; it allows a skilled programmer to interact with the world in complex
+and profound ways. At the same time, thanks to improvements in large language
+models (LLMs), there has also been a rapid development in AI agents that
+
 - **[PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](https://huggingface.co/papers/2612.02018)**  
-  ⬆ 43 upvotes — Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct exe
-- **[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)**  
-  ⬆ 12 upvotes — We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. To
+  ⬆ 46 upvotes — Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct exe
 
 ## HF Daily Papers (Today, by Upvotes)
-- **[No papers indexed yet for 2026-12-05 (HF submissions can lag up to 14 days behind arXiv)]()**  
+- **[No papers indexed yet for 2026-12-06 (HF submissions can lag up to 14 days behind arXiv)]()**  
   
 
 ## arXiv (cs.AI/cs.LG/cs.CL, recent)
-- **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322v1)**  
-  AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ
-- **[Linear? Representation? Hypothesis?](https://arxiv.org/abs/2612.06321v1)**  
-  Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and def
-- **[Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319v1)**  
-  Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf
-- **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](https://arxiv.org/abs/2612.06318v1)**  
-  Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level
-- **[Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312v1)**  
-  Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin
-- **[Sphere Encoders for One-Step Text-to-Image Generation](https://arxiv.org/abs/2612.06311v1)**  
-  One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap
-- **[Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1)**  
-  Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, 
-- **[Low-entanglement tensor-network reservoir computing with memory provided by width](https://arxiv.org/abs/2612.06309v1)**  
-  We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain
-- **[Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information](https://arxiv.org/abs/2612.06305v1)**  
-  We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positiv
-- **[MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304v1)**  
-  Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level p
+- **[UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](https://arxiv.org/abs/2612.07530v1)**  
+  Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolutio
+- **[Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test](https://arxiv.org/abs/2612.07527v1)**  
+  Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have genera
+- **[Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images](https://arxiv.org/abs/2612.07512v1)**  
+  Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are more accessible, but provide only an approximate description of the geometry and do not fully specify h
+- **[InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution](https://arxiv.org/abs/2612.07510v1)**  
+  Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$. A dependency graph binds variable identity and computation order, each node stor
+- **[CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents](https://arxiv.org/abs/2612.07503v1)**  
+  Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), whi
+- **[Three Types of Cost-Aware LLM Routing](https://arxiv.org/abs/2612.07500v1)**  
+  Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilitie
+- **[JoyTwin: Acting While Thinking in Real-Time 3D Games](https://arxiv.org/abs/2612.07498v1)**  
+  Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberates, often rendering its decisions outdated. We introduce JOYTWIN, an as
+- **[Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495v1)**  
+  Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized families of partial differential equations (PDEs) that share a common form yet span heterogeneous parameter
+- **[Cumulant Neural Networks](https://arxiv.org/abs/2612.07490v1)**  
+  Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can provide a proxy for them. For example, CoVariance Neural Networks (VNNs) use the sample covariance 
+- **[Rate, class, and the missing conserved quantity in language models](https://arxiv.org/abs/2612.07486v1)**  
+  A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that it is the shape of the wall confronting scaled language models. Over depth, the normalization scheme of a residual network decides whether a
 
 ## Reddit
 - **[[Reddit fetch failed: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day]]()**  
@@ -121,23 +126,23 @@ grows and shrinks dynamically. When managed inefficiently, this memory can be
   <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="338" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/Alpamayo_short_600x338.gif" style="display: block; margin-bottom: 5px; clear: both;" title="Alpamayo_short_600x33
 
 ## GitHub Trending (AI, new repos)
-- **[rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)**  
-  ★ 1146 — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.
-- **[alexeykrol/AI_report](https://github.com/alexeykrol/AI_report)**  
-  ★ 19 — Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russian, PDF, charts. Quarterly. Free to use with credit (CC BY 4.0
 - **[TileAreaNurture/Flux-Local-Ai](https://github.com/TileAreaNurture/Flux-Local-Ai)**  
-  ★ 18 — Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.
+  ★ 112 — Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.
 - **[TopDeliverer/Flux-Local-Ai-Windows](https://github.com/TopDeliverer/Flux-Local-Ai-Windows)**  
-  ★ 18 — Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles.
+  ★ 112 — Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles.
 - **[Toothulcompact/Flux-Local-Ai-Portable](https://github.com/Toothulcompact/Flux-Local-Ai-Portable)**  
-  ★ 18 — Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management.
+  ★ 112 — Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management.
+- **[alexeykrol/AI_report](https://github.com/alexeykrol/AI_report)**  
+  ★ 21 — Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russian, PDF, charts. Quarterly. Free to use with credit (CC BY 4.0
 - **[biforax/proxicord](https://github.com/biforax/proxicord)**  
   ★ 16 — The CPU-First Vector Search Engine - Fast, accurate semantic retrieval in a compact memory footprint on standard hardware. Zero GPU required. Built for production.
 - **[lucianodiisouza/harnaissance](https://github.com/lucianodiisouza/harnaissance)**  
   ★ 16 — harnaissance is a self-hosted, open source orchestrator for coding agents
 - **[lucidrains/PENNe-pytorch](https://github.com/lucidrains/PENNe-pytorch)**  
-  ★ 12 — Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale
+  ★ 15 — Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale
 - **[EgeSoysal/awesome-ml-roadmap](https://github.com/EgeSoysal/awesome-ml-roadmap)**  
   ★ 7 — A curated, step-by-step roadmap to learn Artificial Intelligence, Machine Learning, Deep Learning, and LLMs from scratch.
 - **[aziz-boujaada/JobPilot-AI](https://github.com/aziz-boujaada/JobPilot-AI)**  
-  ★ 5 — AI-powered job application automation with personalized LaTeX resumes, human approval, Gmail integration and Google Sheets tracking.
+  ★ 6 — AI-powered job application automation with personalized LaTeX resumes, human approval, Gmail integration and Google Sheets tracking.
+- **[marcovisibelli/arabica](https://github.com/marcovisibelli/arabica)**  
+  ★ 4 — ☕ Free AI live captions & real-time translation for Mac — live English subtitles for Zoom, Teams, Google Meet & YouTube. Arabic, Italian, Spanish, Portuguese, Chinese, Japanese. 100% on-device (Whispe
