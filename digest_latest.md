@@ -1,14 +1,16 @@
-# AI Research Digest — 2026-12-09
+# AI Research Digest — 2026-12-10
 
 ## HF Daily Papers (Trending)
 - **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**  
-  ⬆ 113 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
+  ⬆ 115 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
 - **[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)**  
-  ⬆ 174 upvotes — We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual reference
+  ⬆ 193 upvotes — We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual reference
 - **[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**  
-  ⬆ 19 upvotes — Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c
+  ⬆ 22 upvotes — Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c
 - **[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)**  
   ⬆ 14 upvotes — We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. To
+- **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
+  ⬆ 82 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
 - **[The Other Half of the Memory Wall: Serving 35B MoEs from SSD with Trained Routing Prediction](https://huggingface.co/papers/2609.18063)**  
   ⬆ 39 upvotes — Mixture-of-experts (MoE) inference on consumer hardware is bounded by weight memory: a 35B-class model is 19.5GB at 4-bit, and sparsity shrinks the compute per token, not the bytes that must be held. Naive offloading to SSD does not help on its own, because layer N+1's experts must be chosen before 
 - **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**  
@@ -16,8 +18,10 @@
 societies of agents powered by large language models (LLMs). In finance,
 efforts have largely focused on single-agent systems handling specific tasks or
 multi-agent frameworks independently gathering data. However, the multi-agent
-- **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
-  ⬆ 82 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
+- **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)**  
+  ⬆ 16 upvotes — We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t
+- **[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)**  
+  ⬆ 35 upvotes — Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and 
 - **[Efficient Memory Management for Large Language Model Serving with
   PagedAttention](https://huggingface.co/papers/2309.06180)**  
   ⬆ 81 upvotes — High throughput serving of large language models (LLMs) requires batching
@@ -25,75 +29,66 @@ sufficiently many requests at a time. However, existing systems struggle
 because the key-value cache (KV cache) memory for each request is huge and
 grows and shrinks dynamically. When managed inefficiently, this memory can be
 
-- **[PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing](https://huggingface.co/papers/2612.04209)**  
-  ⬆ 17 upvotes — PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral
-- **[OpenDevin: An Open Platform for AI Software Developers as Generalist
-  Agents](https://huggingface.co/papers/2407.16741)**  
-  ⬆ 89 upvotes — Software is one of the most powerful tools that we humans have at our
-disposal; it allows a skilled programmer to interact with the world in complex
-and profound ways. At the same time, thanks to improvements in large language
-models (LLMs), there has also been a rapid development in AI agents that
-
 
 ## HF Daily Papers (Today, by Upvotes)
-- **[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)**  
-  ⬆ 59 upvotes — We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failure
-- **[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)**  
-  ⬆ 47 upvotes — A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions.
-- **[Code Any Shape: Feedforward 3D Program Generation from a Single Image](https://huggingface.co/papers/2612.11712)**  
-  ⬆ 38 upvotes — Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of
-- **[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)**  
-  ⬆ 34 upvotes — Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a
-- **[MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion](https://huggingface.co/papers/2612.13005)**  
-  ⬆ 32 upvotes — Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space wi
-- **[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)**  
-  ⬆ 28 upvotes — We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced
-- **[ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310)**  
-  ⬆ 20 upvotes — On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we obser
-- **[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)**  
-  ⬆ 19 upvotes — Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and 
-- **[Quantization Everywhere with Rotated Fourier Surrogate](https://huggingface.co/papers/2612.00568)**  
-  ⬆ 17 upvotes — Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch be
-- **[DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://huggingface.co/papers/2612.09718)**  
-  ⬆ 16 upvotes — Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterou
+- **[PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?](https://huggingface.co/papers/2612.13820)**  
+  ⬆ 110 upvotes — Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' abil
+- **[Coding2Anything](https://huggingface.co/papers/2612.11844)**  
+  ⬆ 77 upvotes — Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what c
+- **[CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://huggingface.co/papers/2612.11463)**  
+  ⬆ 69 upvotes — We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame c
+- **[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)**  
+  ⬆ 43 upvotes — In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents
+- **[OpticsLab: Can LLM Agents Run Laboratory Experiments?](https://huggingface.co/papers/2612.13082)**  
+  ⬆ 40 upvotes — Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is
+- **[TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://huggingface.co/papers/2612.13699)**  
+  ⬆ 32 upvotes — Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr
+- **[SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale](https://huggingface.co/papers/2612.14240)**  
+  ⬆ 30 upvotes — Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer re
+- **[Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](https://huggingface.co/papers/2612.13254)**  
+  ⬆ 28 upvotes — Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Ex
+- **[ClickWise: From Target Presence to Actionability in GUI Grounding](https://huggingface.co/papers/2612.11116)**  
+  ⬆ 26 upvotes — GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target l
+- **[CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction](https://huggingface.co/papers/2612.15486)**  
+  ⬆ 23 upvotes — Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captu
 
 ## arXiv (cs.AI/cs.LG/cs.CL, recent)
-- **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://arxiv.org/abs/2612.13684v1)**  
-  We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t
-- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678v1)**  
-  Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a
-- **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](https://arxiv.org/abs/2612.13675v1)**  
-  As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the 
-- **[Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](https://arxiv.org/abs/2612.13673v1)**  
-  AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge
-- **[Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](https://arxiv.org/abs/2612.13667v1)**  
-  Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two i
-- **[Why Does Deep Learning Generalize? Coherent Fitting](https://arxiv.org/abs/2612.13660v1)**  
-  Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer 
-- **[A standardized schema for automated meta-analysis of white-matter tracts literature](https://arxiv.org/abs/2612.13658v1)**  
-  Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts
-- **[Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders](https://arxiv.org/abs/2612.13657v1)**  
-  Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, p
-- **[When Early Offline Evaluation Rejects Better Conversion Models](https://arxiv.org/abs/2612.13650v1)**  
-  Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log l
-- **[Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645v1)**  
-  Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability 
+- **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](https://arxiv.org/abs/2612.15491v1)**  
+  Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b
+- **[On the science of autonomous research and discovery I](https://arxiv.org/abs/2612.15488v1)**  
+  We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent
+- **[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](https://arxiv.org/abs/2612.15487v1)**  
+  Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit 
+- **[CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](https://arxiv.org/abs/2612.15475v1)**  
+  As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard d
+- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](https://arxiv.org/abs/2612.15470v1)**  
+  Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra
+- **[MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467v1)**  
+  Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount o
+- **[Proof or Hack? Hacks are Contagious, Intelligence is Less So](https://arxiv.org/abs/2612.15466v1)**  
+  AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean co
+- **[Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](https://arxiv.org/abs/2612.15449v1)**  
+  Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search en
+- **[Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448v1)**  
+  Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remai
+- **[Training LLMs to Guide Research by Studying AI Research Papers](https://arxiv.org/abs/2612.15445v1)**  
+  Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi
 
 ## Reddit
 - **[[Reddit fetch failed: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day]]()**  
   
 
 ## Lab Blog: OpenAI
+- **[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)**  
+  Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
+- **[How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra)**  
+  Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+- **[How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)**  
+  New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
 - **[Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)**  
   Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
 - **[Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)**  
   See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-- **[Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)**  
-  Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
-- **[Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)**  
-  OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-- **[Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)**  
-  Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 
 ## Lab Blog: DeepMind
 - **[Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/)**  
@@ -132,6 +127,8 @@ models (LLMs), there has also been a rapid development in AI agents that
   The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the
 
 ## Lab Blog: NVIDIA Technical Blog
+- **[Solve NCCL Communication Issues Faster with Runtime Diagnostics](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/)**  
+  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nccl-runtime-diagnostics-768x432.png" style="display: block; margin-bottom: 5px; clear: both;" title="nccl-runtim
 - **[Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/)**  
   <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/ai-factory-health-monitoring-1-768x432.jpg" style="display: block; margin-bottom: 5px; clear: both;" title="ai-fa
 - **[Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP](https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/)**  
@@ -140,27 +137,25 @@ models (LLMs), there has also been a rapid development in AI agents that
   <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/side-by-side-globe-weather-data-768x432.png" style="display: block; margin-bottom: 5px; clear: both;" title="side
 - **[Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/)**  
   <img alt="Open model graphic." class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/open-model-unbox-768x432.jpg" style="display: block; margin-bottom: 5px; clear: both;" title="
-- **[How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)**  
-  <img alt="Green cube containing a neural network, surrounded by circular arrows and smaller cubes on a purple background." class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/ni
 
 ## GitHub Trending (AI, new repos)
+- **[QuarkLocksmithDetect/AI-Engineering-Lab](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab)**  
+  ★ 121 — AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.
+- **[PatrolNinjaVelocity/AI-SDK-App-Toolkit](https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit)**  
+  ★ 116 — AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.
+- **[NavyAccountant/AI-SDK-TypeScript-Toolkit](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit)**  
+  ★ 116 — AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.
+- **[raingracklegive/AI-Engineering-Workshop](https://github.com/raingracklegive/AI-Engineering-Workshop)**  
+  ★ 116 — AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.
 - **[TileAreaNurture/Flux-Local-Ai](https://github.com/TileAreaNurture/Flux-Local-Ai)**  
-  ★ 22 — Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.
-- **[alexeykrol/AI_report](https://github.com/alexeykrol/AI_report)**  
-  ★ 21 — Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russian, PDF, charts. Quarterly. Free to use with credit (CC BY 4.0
-- **[lucidrains/PENNe-pytorch](https://github.com/lucidrains/PENNe-pytorch)**  
-  ★ 16 — Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale
+  ★ 81 — Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.
+- **[Hazrat-Ali9/Applied-AI-Engineering](https://github.com/Hazrat-Ali9/Applied-AI-Engineering)**  
+  ★ 53 — 🍏 Applied 🍎 AI 🍑 Engineering 🫐 is 🥦 a 🍆 comprehensive 🌶 engineering 🍐 discipline 🥥 focused 🍟 on 🥒 integrating 🌮 artificial 🥩 intelligence 🍯 into 🍾 practical 🍭 software 🥨 systems 🫑 products 🥔 services 
 - **[jimmytherat33/DoomSeek](https://github.com/jimmytherat33/DoomSeek)**  
-  ★ 11 — DoomSeek - Can an AI escape Hell? Doom in the browser, alpha
+  ★ 14 — DoomSeek - Can an AI escape Hell? Doom in the browser, alpha
 - **[OsamaQwa/lames-agentos](https://github.com/OsamaQwa/lames-agentos)**  
   ★ 11 — An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automation, and business growth.
 - **[ameencfw/NoryxGUI](https://github.com/ameencfw/NoryxGUI)**  
   ★ 10 — A lightweight, beginner-friendly desktop client for OpenCode.
-- **[DDharm007/Orbital-Sentinel](https://github.com/DDharm007/Orbital-Sentinel)**  
-  ★ 5 — An intelligent spacecraft telemetry research platform for detecting anomalies in NASA SMAP and MSL benchmark data using machine learning, model evaluation, and real-time-style historical telemetry rep
-- **[AFA06/hyqanot-radar](https://github.com/AFA06/hyqanot-radar)**  
-  ★ 4 — AI-powered aviation competitive intelligence and commercial decision-support platform. Aviation track winner, AI Ideathon 2026.
-- **[nayan2830/AI-Lecture-Notes-Generator](https://github.com/nayan2830/AI-Lecture-Notes-Generator)**  
-  ★ 3 — AI-powered lecture video transcription and study material generation using Whisper, OpenRouter, BERTScore, Flask, and a responsive Liquid Glass interface.
-- **[mixdive/mixdive](https://github.com/mixdive/mixdive)**  
-  ★ 3 — Self-hosted product analytics
+- **[DeveloperPuneet/NinjaDuel](https://github.com/DeveloperPuneet/NinjaDuel)**  
+  ★ 7 — A Ninja-themed duel game featuring an AI opponent trained using Q-learning (Reinforcement Learning).
