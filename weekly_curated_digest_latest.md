@@ -1,4 +1,4 @@
-# Weekly Curated AI Digest — week of 2026-12-07
+# Weekly Curated AI Digest — week of 2026-12-15
 
 _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anything Tier 1's daily firehose surfaced without enough context, or that a curator flagged as genuinely important this week._
 
@@ -21,22 +21,22 @@ _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anyth
   The Batch News & Insights: I am delighted to present The AI Engineering Skills Map.
 
 ## Newsletter: The Rundown AI
+- **[OpenAI's Skydive runs your computer by voice](https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice)**  
+  PLUS: Turn job notes into invoices with AI
+- **[OpenAI wins back the crowd](https://therundownai.beehiiv.com/p/openai-wins-back-the-crowd)**  
+  PLUS: Answer emails with AI that knows your business
+- **[Anthropic's Dario Amodei is TIME's Person of the Year](https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year)**  
+  PLUS: Research a topic and turn it into a deck with AI
+- **[OpenAI tries to settle the AI water debate](https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate)**  
+  PLUS: Talk to AI instead of typing
+- **[Google’s new Banana brings editing to the forefront](https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront)**  
+  PLUS: Get organized for tax time with AI
+- **[Real-time AI avatar has a Shaq-sized moment](https://therundownai.beehiiv.com/p/real-time-ai-avatar-has-a-shaq-sized-moment)**  
+  PLUS: Go from photo to flowchart with AI
 - **[The NSA's quiet brake on frontier AI](https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai)**  
   PLUS: Find out which Copilot you have at work
 - **[AI discoveries trigger Big Tech’s encryption alarm](https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm)**  
   PLUS: Turn survey comments into a chart with AI
-- **[Bernie Sanders declares AI a 'national emergency'](https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency)**  
-  PLUS: Build a hiring kit with AI
-- **[Amazon, the open-weight AI lab](https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab)**  
-  PLUS: Get feedback on difficult emails with AI
-- **[The AI slowdown, round 2](https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2)**  
-  PLUS: Talk to your AI with ChatGPT’s updated voices
-- **[Encryption may be AI's next math target](https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target)**  
-  PLUS: Let Claude check and fix your code before it ships
-- **[AI takes a swing at physics' biggest puzzle](https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle)**  
-  PLUS: Give jobs to Nod, the personal agent from n8n
-- **[Your AI cheat sheet for Thanksgiving dinner](https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner)**  
-  PLUS: Use Gemini Tasks to hunt for Black Friday prices
 
 ## Newsletter: One Useful Thing (Ethan Mollick)
 - **[The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap)**  
@@ -57,90 +57,90 @@ _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anyth
   How work changes along the exponential
 
 ## Newsletter: MarkTechPost
-- **[Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text](https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/)**  
-  <p>Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/">Amazon Releases Chr
-- **[Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework](https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/)**  
-  <p>Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-fram
-- **[Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model](https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/)**  
-  <p>Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/04/mist
-- **[Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context](https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/)**  
-  <p>Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/">Alibaba Releases Qwen
-- **[Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling](https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/)**  
-  <p>Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/">Google AI Releases MedGemma 2: Open Medical AI Model With 
-- **[Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits](https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/)**  
-  <p>MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/">Meet MiniMax M
-- **[NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model](https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/)**  
-  <p>NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/">NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model</a> appeared first on <a href="https://www.mark
-- **[NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases](https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/)**  
-  <p>NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/">NVIDIA Open-Source
+- **[Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)](https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/)**  
+  <p>Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/">Best I
+- **[DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/)**  
+  <p>DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/">DeepSeek-V4.1-Flash-1214 Adds Computer Use a
+- **[Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params](https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/)**  
+  <p>Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/">Aleph Alpha Releases Bienenelfe-Mini: 1
+- **[How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models](https://www.marktechpost.com/2026/12/13/how-llms-are-trained/)**  
+  <p>LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/13/how-llms-are-trained/">How LLMs Are Trained: 
+- **[Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species](https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/)**  
+  <p>Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/">Goog
+- **[OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price](https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/)**  
+  <p>OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/">OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-
+- **[Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI](https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/)**  
+  <p>Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/">Cloudflare Releas
+- **[Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model](https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/)**  
+  <p>Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/">Thinking Machines Releases I
 
 ## Lab Blog: OpenAI
-- **[Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)**  
-  OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-- **[Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)**  
-  Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-- **[Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)**  
-  Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
-- **[How we measure alignment](https://openai.com/index/how-we-measure-alignment)**  
-  We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
-- **[Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)**  
-  NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+- **[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)**  
+  Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+- **[Meet Skydive](https://openai.com/index/meet-skydive)**  
+  Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+- **[Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)**  
+  OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+- **[Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)**  
+  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+- **[How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex)**  
+  MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
 
 ## Lab Blog: DeepMind
-- **[CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)**  
+- **[Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)**  
+  CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
+- **[Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)**  
   
-- **[Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)**  
-  New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
-- **[From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/)**  
-  Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.
-- **[Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)**  
-  Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.
-- **[Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/)**  
+- **[AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)**  
+  AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
+- **[Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/)**  
+  
+- **[CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)**  
   
 
 ## Lab Blog: Anthropic (unofficial mirror)
-- **[Investing in the public benefit](https://www.anthropic.com/news/public-benefit-fund)**  
-  <article class=""><div class="page-wrapper PostDetail-module-scss-module__UQuRMa__hero"><div class="PostDetail-module-scss-module__UQuRMa__illustrationHeroWrapper"><img alt="Investing in the public benefit" class="PostDetail-module-scss-module__UQuRMa__heroImage" height="1125" src="https://www-cdn.anthropic.com/images/4zrzovbb/website/cbdc2eac6dfb3
-- **[An update on independent evaluators](https://www.anthropic.com/news/an-update-on-independent-evaluators)**  
-  <article class=""><div class="page-wrapper PostDetail-module-scss-module__UQuRMa__hero"><div class="PostDetail-module-scss-module__UQuRMa__illustrationHeroWrapper"><img alt="An update on independent evaluators" class="PostDetail-module-scss-module__UQuRMa__heroImage" height="1125" src="https://www-cdn.anthropic.com/images/4zrzovbb/website/c2af6aeed
-- **[Preparing for the 2026 US midterms](https://www.anthropic.com/news/2026-us-midterms)**  
-  <article class=""><div class="page-wrapper PostDetail-module-scss-module__UQuRMa__hero"><div class="PostDetail-module-scss-module__UQuRMa__illustrationHeroWrapper"><img alt="Preparing for the 2026 US midterms" class="PostDetail-module-scss-module__UQuRMa__heroImage" height="1125" src="https://www-cdn.anthropic.com/images/4zrzovbb/website/609927c7af
-- **[Anthropic opens Singapore office and signs MOU with the Government of Singapore](https://www.anthropic.com/news/singapore-office-opening)**  
-  <article class=""><div class="page-wrapper PostDetail-module-scss-module__UQuRMa__hero"><div class="PostDetail-module-scss-module__UQuRMa__illustrationHeroWrapper"><div class="Illustration-module-scss-module__WyGOtq__root Illustration-module-scss-module__WyGOtq__aspect-wide Illustration-module-scss-module__WyGOtq__padding-lg Illustration-module-scs
-- **[2026 Usage Policy update](https://www.anthropic.com/news/2026-usage-policy-update)**  
-  <article class=""><div class="page-wrapper PostDetail-module-scss-module__UQuRMa__hero"></div><div class="page-wrapper"><article><div class=""><div class="Body-module-scss-module__z40yvW__body"><p class="Body-module-scss-module__z40yvW__reading-column body-2 serif post-text">Each year, Anthropic updates its Usage Policy in response to the evolving 
+- **[Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)**  
+  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text">In August 2026, we published our most recent <a href="https://www.anthropic.com/aug-2026-risk-report">Risk Report</a>, a regular assessment of the level of catastrophic risk our 
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)**  
+  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text">In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The wea
+- **[Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)**  
+  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text"><em>A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle</em>:</p><p class="PA4F1q_reading-column post-text">We strongly suppo
+- **[Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of...](https://www.anthropic.com/news/ipo-close)**  
+  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text">Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00
+- **[Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)**  
+  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text">Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,
 
 ## Lab Blog: NVIDIA Blog
+- **[What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)**  
+  Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research cop
+- **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**  
+  Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving
+- **[Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)**  
+  Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive str
 - **[American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)**  
   In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possib
 - **[NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/)**  
   Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlant
-- **[NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/)**  
-  When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]
-- **[Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/)**  
-  The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [&#8230;]
-- **[NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/)**  
-  Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed
 
 ## Lab Blog: NVIDIA Technical Blog
-- **[How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)**  
-  <img alt="Green cube containing a neural network, surrounded by circular arrows and smaller cubes on a purple background." class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured-768x432.jpg" style="display: block; margin-bottom: 5px; clear: 
-- **[Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization](https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/)**  
-  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/hpc-for-dev-efficiency-tech-blog-sc26-social-1920x1080-5948212-768x432.jpeg" style="display: block; margin-bottom: 5px; clear: both;" title="HPC for Dev - Promo Pack - Energy Efficiency Tech Blog - SC26" width="76
-- **[Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/)**  
-  <img alt="Animation comparing red scan points of the Stanford bunny with a reconstructed surface colored by estimated uncertainty." class="webfeedsFeaturedVisual wp-post-image" height="338" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/cuda-tile-simt-stanford-bunny-featured.gif" style="display: block; margin-bottom: 5px; clear:
-- **[How to Validate an AI Factory Software Stack Ahead of Hardware Delivery](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)**  
-  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-mokka-dsx-air-768x432.png" style="display: block; margin-bottom: 5px; clear: both;" title="nvidia-mokka-dsx-air" width="768" />Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the 
-- **[Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/)**  
-  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="338" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/Alpamayo_short_600x338.gif" style="display: block; margin-bottom: 5px; clear: both;" title="Alpamayo_short_600x338" width="600" />As robots take on more varied tasks in complex environments, reasoning models becom
+- **[NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin](https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/)**  
+  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/techblog_featured2_1520x855-768x432.jpg" style="display: block; margin-bottom: 5px; clear: both;" title="techblog_featured2_1520x855" width="768" />In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as
+- **[Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/)**  
+  <img alt="A person working at a computer behind an overlaid diagram of connected optimization and AI workflow components." class="webfeedsFeaturedVisual wp-post-image" height="338" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-cuopt.gif" style="display: block; margin-bottom: 5px; clear: both;" title="agentic-ai-cuopt
+- **[Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)**  
+  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/retail-shopping-assistant-featured-1920x1080-1-768x432.jpeg" style="display: block; margin-bottom: 5px; clear: both;" title="retail-shopping-assistant-featured-1920x1080" width="768" />Third-party AI agents have o
+- **[Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/)**  
+  <img alt="Three ornate, bronze-colored airships fly above a hazy landscape in the Nocturne Airship scene." class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/As-Nocturne-3840-2160-768x432.jpg" style="display: block; margin-bottom: 5px; clear: both;" title="Nocturne Airship" w
+- **[How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE](https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/)**  
+  <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="338" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/halos-safe.gif" style="display: block; margin-bottom: 5px; clear: both;" title="halos-safe" width="600" />Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, incl
 
 ## ⚠️ Manual Check Needed (not automatable)
 - **Import AI (Jack Clark)** — https://jack-clark.net/
