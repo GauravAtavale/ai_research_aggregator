@@ -1,51 +1,33 @@
-# AI Research Digest — 2026-12-18
+# AI Research Digest — 2026-12-19
 
 ## HF Daily Papers (Trending)
 - **[360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573)**  
-  ⬆ 271 upvotes — Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equire
+  ⬆ 275 upvotes — Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equire
 - **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**  
-  ⬆ 112 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
+  ⬆ 114 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
 - **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
   ⬆ 83 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
-- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**  
-  ⬆ 97 upvotes — Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic si
-- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**  
-  ⬆ 15 upvotes — In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other 
+- **[GNM Head: A Generative aNthropometric Model of the human head](https://huggingface.co/papers/2607.23687)**  
+  ⬆ 7 upvotes — Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated im
 - **[Kronos: A Foundation Model for the Language of Financial Markets](https://huggingface.co/papers/2508.02739)**  
   ⬆ 66 upvotes — The success of large-scale pre-training paradigm, exemplified by Large
 Language Models (LLMs), has inspired the development of Time Series Foundation
 Models (TSFMs). However, their application to financial candlestick (K-line)
 data remains limited, often underperforming non-pre-trained architectures
-- **[INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models](https://huggingface.co/papers/2607.26056)**  
-  ⬆ 17 upvotes — Forward latent world models predict how actions change a scene, but recover actions for a desired change only through expensive test-time search. We introduce INTACT (INtent-To-ACTion), an end-to-end JEPA that turns action-labeled, reward-free trajectories into a deployable intent-to-action interfac
+- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**  
+  ⬆ 17 upvotes — In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other 
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://huggingface.co/papers/2612.15631)**  
+  ⬆ 97 upvotes — Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic si
 - **[OTel: Building Domain-Specialized Telecom LLM Foundations for Intelligent Networks](https://huggingface.co/papers/2608.15436)**  
   ⬆ 1 upvotes — Frontier AI models have advanced rapidly, but they still struggle with telecom-specific tasks. We present Open Telco (OTel), an open telecom AI resource with derived datasets for retrieval, reranking, instruction tuning, and safety/abstention, plus 30 full-parameter post-trained baselines across emb
+- **[INTACT: Isomorphic Intent-to-Action Learning for Search-Free World Models](https://huggingface.co/papers/2607.26056)**  
+  ⬆ 17 upvotes — Forward latent world models predict how actions change a scene, but recover actions for a desired change only through expensive test-time search. We introduce INTACT (INtent-To-ACTion), an end-to-end JEPA that turns action-labeled, reward-free trajectories into a deployable intent-to-action interfac
 - **[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)**  
   ⬆ 8 upvotes — We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-gr
-- **[GNM Head: A Generative aNthropometric Model of the human head](https://huggingface.co/papers/2607.23687)**  
-  ⬆ 6 upvotes — Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated im
 
 ## HF Daily Papers (Today, by Upvotes)
-- **[AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://huggingface.co/papers/2612.23279)**  
-  ⬆ 338 upvotes — Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back
-- **[ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://huggingface.co/papers/2612.28817)**  
-  ⬆ 71 upvotes — How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot c
-- **[ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://huggingface.co/papers/2612.29160)**  
-  ⬆ 63 upvotes — Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens
-- **[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238)**  
-  ⬆ 56 upvotes — World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interact
-- **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://huggingface.co/papers/2612.29132)**  
-  ⬆ 47 upvotes — Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improv
-- **[COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://huggingface.co/papers/2612.27404)**  
-  ⬆ 47 upvotes — Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with sc
-- **[PEAR-Go: Learning to Use Robots Efficiently](https://huggingface.co/papers/2612.29072)**  
-  ⬆ 40 upvotes — Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no p
-- **[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://huggingface.co/papers/2612.29005)**  
-  ⬆ 39 upvotes — In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce
-- **[AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://huggingface.co/papers/2612.29408)**  
-  ⬆ 39 upvotes — Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introdu
-- **[FEAL: The First Exam for Agentic Laboratories](https://huggingface.co/papers/2612.25628)**  
-  ⬆ 30 upvotes — AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent count
+- **[No papers indexed yet for 2026-12-19 (HF submissions can lag up to 14 days behind arXiv)]()**  
+  
 
 ## arXiv (cs.AI/cs.LG/cs.CL, recent)
 - **[On Post-Hoc Dimensionality Reduction of Text Embeddings](https://arxiv.org/abs/2612.29450v1)**  
@@ -134,23 +116,23 @@ data remains limited, often underperforming non-pre-trained architectures
   <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/03/agentic-ai-enterprise-agents-gtc26-press-1920x1080-1-768x432.png" style="display: block; margin-bottom: 5px; clea
 
 ## GitHub Trending (AI, new repos)
-- **[galinabell/world-machine](https://github.com/galinabell/world-machine)**  
-  ★ 189 — World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.
-- **[dmoliveira/scikit-learn-in-rust](https://github.com/dmoliveira/scikit-learn-in-rust)**  
-  ★ 106 — Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.
 - **[pretty021/FaceLookup.online](https://github.com/pretty021/FaceLookup.online)**  
   ★ 32 — FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
 - **[Melitra/melitra-client](https://github.com/Melitra/melitra-client)**  
   ★ 9 — Melitra's client tools. Multiplayer AI at dev time. Melitra Multi brings in expert judgement before code review.
 - **[SawhneySatvik/opendive](https://github.com/SawhneySatvik/opendive)**  
   ★ 9 — Your computer agent shouldn't need an expensive model for every click, keystroke or decision.  OpenDive combines deterministic automation, adaptive model routing and independent action verification to
-- **[HimanshuMohanty-Git24/Ethosutra](https://github.com/HimanshuMohanty-Git24/Ethosutra)**  
-  ★ 8 — An open-source artificial life experiment exploring philosophy, intelligence, chance, and the emergence of civilizations across generations.
 - **[okyssta/opendive](https://github.com/okyssta/opendive)**  
   ★ 8 — Open-source Skydive-style computer-use agent — talk or type, it drives your desktop in real time. 50+ providers, local models, windowed app, MCP.
 - **[martian-707/Full-Stack-Agentic-AI-for-Aircraft-Engine-Selection-and-Performance-Optimisation](https://github.com/martian-707/Full-Stack-Agentic-AI-for-Aircraft-Engine-Selection-and-Performance-Optimisation)**  
   ★ 5 — Vector 707 is a full-stack AI agent for aircraft engine selection. It screens documented Airbus and Boeing engine pairings, compares mission costs and direct CO₂ emissions under illustrative assumptio
 - **[TEKAweb/TEKA-BRAIN](https://github.com/TEKAweb/TEKA-BRAIN)**  
   ★ 4 — TEKA BRAIN (TEK01) 
+- **[tjamescouch/sel](https://github.com/tjamescouch/sel)**  
+  ★ 4 — A language for expressing optimization programs
 - **[rsamwilson2323-cloud/DevCheatSheets](https://github.com/rsamwilson2323-cloud/DevCheatSheets)**  
   ★ 3 — 🚀 DevCheatSheets: 125+ editable, print-ready Word cheat sheets for shortcuts & commands across programming, web dev, AI/ML, databases, cybersecurity, DevOps, cloud & design tools—built to learn faster
+- **[dev17-arch/admissions-predictor-skill](https://github.com/dev17-arch/admissions-predictor-skill)**  
+  ★ 3 — Claude skill that predicts university admission chances: reach/match/safety, Harvard-style ratings, gap analysis.
+- **[martian-707/Wind-Tunnel-Time-Saving-LLM-707](https://github.com/martian-707/Wind-Tunnel-Time-Saving-LLM-707)**  
+  ★ 3 — LLM-assisted wind tunnel capability assessment and test campaign optimisation. A full-stack engineering application integrating retrieval-augmented generation (RAG), automated facility screening, test
