@@ -735,3 +735,9 @@ timestamp_utc,source,status,item_count,error
 2026-12-26 03:39:03 UTC,Reddit,failed,1,403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day
 2026-12-26 03:39:03 UTC,Lab Blogs,ok,25,partial failures: Perplexity (Discover Daily podcast): object has no attribute 'link'
 2026-12-26 03:39:03 UTC,GitHub Trending,ok,10,
+2026-12-27 03:09:41 UTC,HF Daily Papers,ok,11,today: 0 items parsed; raw response keys: <class 'list'>
+2026-12-27 03:09:41 UTC,arXiv,ok,10,
+2026-12-27 03:09:41 UTC,Hacker News,empty,0,
+2026-12-27 03:09:41 UTC,Reddit,failed,1,403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day
+2026-12-27 03:09:41 UTC,Lab Blogs,ok,25,partial failures: Perplexity (Discover Daily podcast): object has no attribute 'link'
+2026-12-27 03:09:41 UTC,GitHub Trending,failed,1,"HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /search/repositories?q=topic%3Aartificial-intelligence+created%3A%3E2026-12-20&sort=stars&order=desc&per_page=10 (Caused by NameResolutionError(""HTTPSConnection(host='api.github.com', port=443): Failed to resolve 'api.github.com' ([Errno -3] Temporary failure in name resolution)""))"
