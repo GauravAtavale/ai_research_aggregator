@@ -1,4 +1,4 @@
-# Weekly Curated AI Digest — week of 2026-12-21
+# Weekly Curated AI Digest — week of 2026-12-28
 
 _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anything Tier 1's daily firehose surfaced without enough context, or that a curator flagged as genuinely important this week._
 
@@ -21,6 +21,8 @@ _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anyth
   The Batch News & Insights: I am delighted to present The AI Engineering Skills Map.
 
 ## Newsletter: The Rundown AI
+- **[AI’s wildest year, rewound](https://therundownai.beehiiv.com/p/ai-s-wildest-year-rewound)**  
+  PLUS: Find the reply you owe with Copilot in Outlook
 - **[Claude digs up biology’s hidden secrets](https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets)**  
   PLUS: Get better AI drafts with five questions
 - **[Four states sue AI labs over safety risks](https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks)**  
@@ -35,8 +37,6 @@ _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anyth
   PLUS: Research a topic and turn it into a deck with AI
 - **[OpenAI tries to settle the AI water debate](https://therundownai.beehiiv.com/p/openai-tries-to-settle-the-ai-water-debate)**  
   PLUS: Talk to AI instead of typing
-- **[Google’s new Banana brings editing to the forefront](https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront)**  
-  PLUS: Get organized for tax time with AI
 
 ## Newsletter: One Useful Thing (Ethan Mollick)
 - **[Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep)**  
@@ -57,55 +57,58 @@ _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anyth
   The Summer 2026 Edition
 
 ## Newsletter: MarkTechPost
-- **[Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model](https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/)**  
-  <p>Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/">Prime Intellect Releases INTELLECT-4, a 284B Open-
-- **[Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra](https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/)**  
-  <p>Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, 
-- **[Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning](https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/)**  
-  <p>Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/">Google
-- **[Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters](https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/)**  
-  <p>A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/">Mixture of Experts Explained: Why a 1.1T Mode
-- **[Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour](https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/)**  
-  <p>Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/">Inworld AI Releases Realtime STT-1.5
-- **[Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall](https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/)**  
-  <p>Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/">Liquid A
-- **[Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute](https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/)**  
-  <p>Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/">Meta Releases Muse Realti
-- **[Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model](https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/)**  
-  <p>Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.</p>
-<p>The post <a href="https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-
+- **[What Is a Token Factory? How It Works, Costs and Limits](https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/)**  
+  <p>A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/28/what-is-a-to
+- **[What Is MCP? How It Works, What It Costs and Where It Fails](https://www.marktechpost.com/2026/12/28/what-is-mcp/)**  
+  <p>MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/28/what-is-mcp/">What Is MCP? How It Works, What It Costs and Where It Fails</a> appeared first on <a h
+- **[What Is a Decision Model? How It Works, Best Models and Limits](https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/)**  
+  <p>A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/">What Is a Decision Model? How It Wo
+- **[From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026](https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/)**  
+  <p>A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/">From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Te
+- **[Meet Superintelligence 1: A 72.9M Reasoning Model](https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/)**  
+  <p>CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-rele
+- **[Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more](https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/)**  
+  <p>We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/">Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and m
+- **[Meet Orion: A New Superhuman Optimization Software](https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/)**  
+  <p>Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/">Meet Orion: A New Superhuman Optimiz
+- **[From Decision Models to World Models: Top 20 AI Technologies of 2026](https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/)**  
+  <p>A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks.</p>
+<p>The post <a href="https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/">From Decision Models to World Models: Top 20 AI Technologies of 2026</a
 
 ## Lab Blog: OpenAI
-- **[Introducing OpenAI Voyager](https://openai.com/index/voyager)**  
-  <p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>
-- **[GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)**  
-  <p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>
-- **[The next generation of game development](https://openai.com/index/next-generation-game-development)**  
-  <p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>
-- **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)**  
-  <p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>
-- **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)**  
-  <p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>
+- **[Animating worlds](https://openai.com/index/animating-worlds)**  
+  <p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>
+- **[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)**  
+  <p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>
+- **[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)**  
+  <p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>
+- **[An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)**  
+  <p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>
+- **[Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)**  
+  <p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>
 
 ## Lab Blog: DeepMind
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)**  
+  
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)**  
+  An early assessment of Google DeepMind’s built-in security oversight agent.
 - **[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)**  
   
 - **[Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)**  
   
 - **[Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)**  
   
-- **[How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)**  
-  
-- **[Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)**  
-  
 
 ## Lab Blog: Anthropic (unofficial mirror)
+- **[Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)**  
+  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="f4L05W_Bar"><div class="otSNYa_Accordion"><div class="otSNYa_Item"></div></div></div><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><h2 class="tOQyXa_headline-4 PA4F1q_reading-column post-heading" id="introduction">Introduction</h2><p class="PA4F1q_reading
 - **[Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)**  
   <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="f4L05W_Bar"><div class="otSNYa_Accordion"><div class="otSNYa_Item"></div></div></div><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text">Today we’re publishing an updated version of Claude’s constitution, which describ
 - **[Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**  
@@ -114,8 +117,6 @@ _Tier 2: curated newsletters + direct lab blog re-check. Use this to catch anyth
   <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text"><em>By Sam McCandlish, Co-Founder and Responsible Scaling Officer</em> </p><h3 class="tOQyXa_headline-5 PA4F1q_reading-column post-section" id="overview">Overview</h3><p class="P
 - **[Introducing Claude Conjectures](https://www.anthropic.com/conjectures)**  
   <article class="bg-default"><span hidden=""></span><section class="qft7Yq_root"><div class="qft7Yq_ground theme-black"><div class="CZ6E-a_root"><div class="YRnoRW_root"><div class="YRnoRW_artwork"></div><button class="f9ZZrG_button f9ZZrG_corner-small f9ZZrG_variant-secondary f9ZZrG_size-medium f9ZZrG_icon-format-icon-only YRnoRW_pause Dg4lqa_butto
-- **[Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)**  
-  <div class=""><article class="EaEYjq_Article"><span hidden=""></span><div class="f4L05W_Bar"><div class="otSNYa_Accordion"><div class="otSNYa_Item"></div></div></div><div class="EaEYjq_ContentWrapper"><div class="PA4F1q_body"><p class="PA4F1q_reading-column post-text">For the past year, Anthropic and HHMI Janelia Research Campus have been working w
 
 ## Lab Blog: NVIDIA Blog
 - **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**  
