@@ -1,31 +1,31 @@
-# AI Research Digest — 2026-12-27
+# AI Research Digest — 2026-12-29
 
 ## HF Daily Papers (Trending)
 - **[GNM Head: A Generative aNthropometric Model of the human head](https://huggingface.co/papers/2607.23687)**  
   ⬆ 14 upvotes — Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated im
-- **[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**  
-  ⬆ 30 upvotes — Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c
 - **[MinerU2.5: A Decoupled Vision-Language Model for Efficient
   High-Resolution Document Parsing](https://huggingface.co/papers/2509.22186)**  
   ⬆ 184 upvotes — We introduce MinerU2.5, a 1.2B-parameter document parsing vision-language
 model that achieves state-of-the-art recognition accuracy while maintaining
 exceptional computational efficiency. Our approach employs a coarse-to-fine,
 two-stage parsing strategy that decouples global layout analysis from loc
+- **[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**  
+  ⬆ 30 upvotes — Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c
 - **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
   ⬆ 83 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
 - **[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)**  
   ⬆ 92 upvotes — Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pri
 - **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**  
   ⬆ 122 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
+- **[One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://huggingface.co/papers/2612.41456)**  
+  ⬆ 88 upvotes — Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti
 - **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**  
   ⬆ 177 upvotes — Significant progress has been made in automated problem-solving using
 societies of agents powered by large language models (LLMs). In finance,
 efforts have largely focused on single-agent systems handling specific tasks or
 multi-agent frameworks independently gathering data. However, the multi-agent
-- **[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://huggingface.co/papers/2612.41443)**  
-  ⬆ 36 upvotes — Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes
-- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)**  
-  ⬆ 18 upvotes — In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other 
+- **[Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://huggingface.co/papers/2611.26603)**  
+  ⬆ 42 upvotes — We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-fra
 - **[Efficient Memory Management for Large Language Model Serving with
   PagedAttention](https://huggingface.co/papers/2309.06180)**  
   ⬆ 84 upvotes — High throughput serving of large language models (LLMs) requires batching
@@ -35,30 +35,38 @@ grows and shrinks dynamically. When managed inefficiently, this memory can be
 
 
 ## HF Daily Papers (Today, by Upvotes)
-- **[No papers indexed yet for 2026-12-27 (HF submissions can lag up to 14 days behind arXiv)]()**  
-  
+- **[TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://huggingface.co/papers/2612.42213)**  
+  ⬆ 11 upvotes — World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaff
+- **[Improving Generalist Policies via Contrastive Flow at Test-Time](https://huggingface.co/papers/2612.27445)**  
+  ⬆ 4 upvotes — Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet 
+- **[Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](https://huggingface.co/papers/2612.41890)**  
+  ⬆ 2 upvotes — We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots
+- **[Code2World2Action: Code-Guided World Action Models](https://huggingface.co/papers/2612.42338)**  
+  ⬆ 1 upvotes — World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to th
+- **[Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers](https://huggingface.co/papers/2612.38874)**  
+  Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, 
 
 ## arXiv (cs.AI/cs.LG/cs.CL, recent)
-- **[WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455v1)**  
-  Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. 
-- **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1)**  
-  Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450v1)**  
-  Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l
-- **[Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447v1)**  
-  World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: 
-- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437v1)**  
-  Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio
-- **[Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435v1)**  
-  Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of suc
-- **[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1)**  
-  Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped 
-- **[Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429v1)**  
-  Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, 
-- **[MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428v1)**  
-  Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co
-- **[At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423v1)**  
-  Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate seve
+- **[TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation](https://arxiv.org/abs/2612.43015v1)**  
+  Diffusion and flow-based models generate 3D molecules by gradually denoising random initial structures over many steps, jointly refining atomic coordinates and chemical structure (atom types, bonds, and charges). Reducing the number of steps lowers sampling cost, but each step must then make a large
+- **[Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss](https://arxiv.org/abs/2612.43014v1)**  
+  Embedding indexes are shrunk by truncation and quantization, justified by small benchmark losses. We ask whether benchmarks hide damage to fine-grained meaning. We score minimal pairs for negation, exclusion, negation scope, numbers and antonyms next to identically scored coarse controls, under 57 c
+- **[Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models](https://arxiv.org/abs/2612.43002v1)**  
+  Protein language models (PLMs) support structure prediction, function annotation and protein engineering. Most widely used PLMs are encoder-only; encoder-decoder PLMs such as ProtT5, Ankh and ProstT5 pair bidirectional sequence representations with conditional sequence prediction. How such a model s
+- **[HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression](https://arxiv.org/abs/2612.42997v1)**  
+  Large language models increasingly answer many questions about the same long document, such as a report, a codebase or a chat history. To do so, they keep an internal memory of the document, the key-value (KV) cache, which grows with the document and can take gigabytes of GPU memory. Compressing thi
+- **[Query Limits for Cost Reduction at Fixed Quality](https://arxiv.org/abs/2612.42993v1)**  
+  We determine how many queries to a black-box policy are needed to lower its cost at fixed quality. Language model routers and cloud schedulers choose actions at changing prices, and the same quality would often cost less if each action were used when cheap. To find this saving, a wrapper around the 
+- **[LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation](https://arxiv.org/abs/2612.42984v1)**  
+  Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the s
+- **[Do Embodied In-Context Learners Infer Physics from Demonstrations?](https://arxiv.org/abs/2612.42983v1)**  
+  A robot policy that learns in context can use a demonstration in three ways: it can copy the action, infer the physics of the scene from the goal that the action was chosen for, or infer it from the outcome that followed. Because a successful demonstration reaches its goal, all three uses prescribe 
+- **[Natural Speech Encodes Early Markers of Cognitive Decline: Evidence from Clinical Conversations](https://arxiv.org/abs/2612.42978v1)**  
+  Alzheimer's disease and related dementia (ADRD) remain largely undiagnosed, as early cognitive symptoms are rarely captured by structured clinical data. Natural speech offers a sensitive, non-invasive window into cognitive decline that structured clinical data cannot provide. This study validates co
+- **[CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering](https://arxiv.org/abs/2612.42961v1)**  
+  Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identities, image geometry and evaluator formats as outputs pass between stages. A high validation score does
+- **[Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires](https://arxiv.org/abs/2612.42960v1)**  
+  Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning. Few published data-driven studies report both discrimination and probability calibration
 
 ## Reddit
 - **[[Reddit fetch failed: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day]]()**  
@@ -125,23 +133,23 @@ grows and shrinks dynamically. When managed inefficiently, this memory can be
   <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/03/agentic-ai-enterprise-agents-gtc26-press-1920x1080-1-768x432.png" style="display: block; margin-bottom: 5px; clea
 
 ## GitHub Trending (AI, new repos)
-- **[pixelgood8656/devika](https://github.com/pixelgood8656/devika)**  
-  ★ 447 — For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your machine.
-- **[marina-kaya2000/litserve](https://github.com/marina-kaya2000/litserve)**  
-  ★ 442 — LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.
-- **[coolriversync/mirascope](https://github.com/coolriversync/mirascope)**  
-  ★ 436 — Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.
 - **[vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood)**  
-  ★ 133 — The most atomic way to train and inference a GPT in pure, dependency-free Blood
+  ★ 139 — The most atomic way to train and inference a GPT in pure, dependency-free Blood
 - **[moysesinsan23/clickup-full-bajaren](https://github.com/moysesinsan23/clickup-full-bajaren)**  
   ★ 132 — Connect AI assistants to ClickUp and call API operations through a local MCP server.
 - **[Tech-Side-Quest/phantom](https://github.com/Tech-Side-Quest/phantom)**  
-  ★ 25 — Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.
+  ★ 26 — Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.
+- **[Kzggzk/sleep-is-all-you-need](https://github.com/Kzggzk/sleep-is-all-you-need)**  
+  ★ 8 — Sleep Is All You Need 睡一觉就够了 — KZG 的大睡理论全书开源：AI 时代的睡眠经济学、想象力主权与生物资本重估。Full open-source book by KZG.
 - **[openpol-world/openpol](https://github.com/openpol-world/openpol)**  
   ★ 7 — The digital police that belongs to everyone. We are building the world's greatest AI to fight crime and protect people, in the real world and online. Enter the site ↓
+- **[NathanNT/AI-play-clash](https://github.com/NathanNT/AI-play-clash)**  
+  ★ 5 — A neural network learns to attack in Clash of Clans: imitation first, then reinforcement learning. Paper and tools to build your own exam.
 - **[Seizmann/niuna](https://github.com/Seizmann/niuna)**  
   ★ 5 — An AI code-review bot for GitHub pull requests.
-- **[caiolucass/JobPulse](https://github.com/caiolucass/JobPulse)**  
-  ★ 5 — Job searching with position-specific resumes: installable app, MCP kit for career operations, and any AI.
+- **[NITISH-027/briefready](https://github.com/NITISH-027/briefready)**  
+  ★ 4 — Turns a client message into every decision the project needs, marked Confirmed, Unclear or Missing, with the client's own words behind each line and a question for every gap.
 - **[QianMeixia/VRO](https://github.com/QianMeixia/VRO)**  
   ★ 3 — VRO · 灯火研究所｜面向授权源码的 AI 安全研究系统。灯火图持续拓展研究视野，缝线师连接散落的线索。这里分享设计思路和中文介绍视频。
+- **[senithkuruvitage/SentiMind-AI](https://github.com/senithkuruvitage/SentiMind-AI)**  
+  ★ 3 — A sentiment analysis project exploring machine learning, natural language processing, text preprocessing, and sentiment classification using Python.
