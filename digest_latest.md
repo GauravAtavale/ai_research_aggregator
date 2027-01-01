@@ -1,4 +1,4 @@
-# AI Research Digest — 2026-12-30
+# AI Research Digest — 2026-12-31
 
 ## HF Daily Papers (Trending)
 - **[MinerU2.5: A Decoupled Vision-Language Model for Efficient
@@ -11,67 +11,71 @@ two-stage parsing strategy that decouples global layout analysis from loc
   ⬆ 15 upvotes — Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated im
 - **[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)**  
   ⬆ 33 upvotes — Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c
-- **[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)**  
-  Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updat
 - **[Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224)**  
-  ⬆ 84 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
+  ⬆ 85 upvotes — LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harnesses. However, deploying RSI in open-world settings still faces two critical challenges. First, o
+- **[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)**  
+  ⬆ 1 upvotes — Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updat
 - **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442)**  
-  ⬆ 126 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
-- **[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)**  
-  ⬆ 99 upvotes — Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film pro
-- **[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)**  
-  ⬆ 212 upvotes — Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as con
+  ⬆ 130 upvotes — The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui
+- **[SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821)**  
+  ⬆ 51 upvotes — Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First,
+- **[MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction](https://huggingface.co/papers/2604.27393)**  
+  ⬆ 70 upvotes — Recent progress in multimodal large language models (MLLMs) has brought AI capabilities from static offline data processing to real-time streaming interaction, yet they still remain far from human-level multimodal interaction. The key bottlenecks are no longer modality coverage or latency alone, but
+- **[MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and
+  Training Recipe](https://huggingface.co/papers/2509.18154)**  
+  ⬆ 64 upvotes — Multimodal Large Language Models (MLLMs) are undergoing rapid progress and
+represent the frontier of AI development. However, their training and inference
+efficiency have emerged as a core bottleneck in making MLLMs more accessible
+and scalable. To address the challenges, we present MiniCPM-V 4.5, a
 - **[TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138)**  
-  ⬆ 178 upvotes — Significant progress has been made in automated problem-solving using
+  ⬆ 179 upvotes — Significant progress has been made in automated problem-solving using
 societies of agents powered by large language models (LLMs). In finance,
 efforts have largely focused on single-agent systems handling specific tasks or
 multi-agent frameworks independently gathering data. However, the multi-agent
-- **[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)**  
-  ⬆ 96 upvotes — Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pri
 
 ## HF Daily Papers (Today, by Upvotes)
-- **[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)**  
-  ⬆ 99 upvotes — Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film pro
-- **[When Agents Can Rewrite Model Weights](https://huggingface.co/papers/2612.44245)**  
-  ⬆ 89 upvotes — Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, rep
-- **[Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](https://huggingface.co/papers/2612.43788)**  
-  ⬆ 48 upvotes — Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies wid
-- **[HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://huggingface.co/papers/2612.43893)**  
-  ⬆ 37 upvotes — We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on
-- **[HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors](https://huggingface.co/papers/2612.45443)**  
-  ⬆ 34 upvotes — Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a s
-- **[DesignX: Coding and Generation for Recommendation-Based Visual Design](https://huggingface.co/papers/2612.43775)**  
-  ⬆ 26 upvotes — Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, w
-- **[CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](https://huggingface.co/papers/2612.45348)**  
-  ⬆ 23 upvotes — In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench,
-- **[PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://huggingface.co/papers/2612.47147)**  
-  ⬆ 21 upvotes — Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th
-- **[One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering](https://huggingface.co/papers/2612.43752)**  
-  ⬆ 20 upvotes — Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at
-- **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://huggingface.co/papers/2612.37570)**  
-  ⬆ 17 upvotes — Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identi
+- **[WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://huggingface.co/papers/2612.47164)**  
+  ⬆ 108 upvotes — Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,
+- **[Omni Agents' Last Exam](https://huggingface.co/papers/2612.48994)**  
+  ⬆ 94 upvotes — While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question a
+- **[Reelvolve: Recursively Self-Evolving Code-Video Agents](https://huggingface.co/papers/2612.45391)**  
+  ⬆ 76 upvotes — Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif
+- **[Learning the dynamics of clinical trajectories during hospitalization](https://huggingface.co/papers/2612.47620)**  
+  ⬆ 65 upvotes — Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregu
+- **[SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821)**  
+  ⬆ 49 upvotes — Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First,
+- **[Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://huggingface.co/papers/2612.48633)**  
+  ⬆ 43 upvotes — We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts 
+- **[PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models](https://huggingface.co/papers/2612.47191)**  
+  ⬆ 37 upvotes — Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding
+- **[VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout](https://huggingface.co/papers/2612.46430)**  
+  ⬆ 26 upvotes — Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a sca
+- **[R-DiT: Recursive Diffusion Transformers](https://huggingface.co/papers/2612.48479)**  
+  ⬆ 25 upvotes — Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory 
+- **[Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](https://huggingface.co/papers/2612.45939)**  
+  ⬆ 20 upvotes — Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether p
 
 ## arXiv (cs.AI/cs.LG/cs.CL, recent)
-- **[AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312v1)**  
-  3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility.
-- **[Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts](https://arxiv.org/abs/2612.48295v1)**  
-  LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against the source text. Precision ranged from .45 to .75 across re
-- **[Teaching Video Agents When and Where to Look with Counterfactual Information Gain](https://arxiv.org/abs/2612.48290v1)**  
-  Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance. An efficient agent mus
-- **[Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions](https://arxiv.org/abs/2612.48287v1)**  
-  As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content. Existing approaches to dense video captioning primarily rely on supervised
-- **[ChemScientistBench: can AI agents work as computational chemists?](https://arxiv.org/abs/2612.48285v1)**  
-  Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficien
-- **[ShotAlign: Improving Prompt Format Robustness with Activation Steering](https://arxiv.org/abs/2612.48282v1)**  
-  Changing only the format of a prompt, such as its casing, separators or option layout, can change the accuracy of a large language model (LLM) by tens of points, even when the instruction itself stays the same. Few-shot demonstrations remove most of this spread, but at a cost of multiple demonstrati
-- **[What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET](https://arxiv.org/abs/2612.48281v1)**  
-  When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants 
-- **[Kill Matching: learning to generate structured data with killed Markov chains](https://arxiv.org/abs/2612.48278v1)**  
-  Many structured objects can be built one step at a time, e.g. a molecule by adding atoms and bonds. New objects can be generated by a random walk that takes these steps until it is killed, returning its final state. We introduce Kill Matching, a scalable, simulation-free framework for learning such 
-- **[Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies](https://arxiv.org/abs/2612.48263v1)**  
-  This study examines the prediction of bus travel times within urban corridors, using an extensive dataset from transit management databases and on-street sensors. The analysis focuses on a range of variables, including corridor configuration, general traffic conditions, and intrinsic bus transit fac
-- **[Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.48261v1)**  
-  Transferring coordination experience to novel teams is central to cooperative multi-agent reinforcement learning (MARL). Recent cross-task methods address varying team sizes via reusable coordination structures. However, when agent capabilities also change, the same action may produce different effe
+- **[Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach](https://arxiv.org/abs/2612.50269v1)**  
+  Generative diffusion models typically learn the underlying structure of a target distribution from data, even when substantial prior knowledge about that structure is available. Encoding this knowledge directly in the dynamics can constrain the states a sampler visits, even when the learned score is
+- **[Cross-modal drifting](https://arxiv.org/abs/2612.50266v1)**  
+  Learning a conditional distribution from paired modalities can be challenging when each source observation has only one observed target. For conditional drifting, using that single paired target as the empirical target specifies a point mass rather than the population-conditional. We introduce cross
+- **[Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen](https://arxiv.org/abs/2612.50264v1)**  
+  A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then ba
+- **[CHAT: Automated, constrained and hard-label attacks on tabular models](https://arxiv.org/abs/2612.50258v1)**  
+  Evaluating tabular models' adversarial robustness is particularly challenging, as input perturbations must satisfy domain constraints (i.e., semantic relationships between features) to reflect realistic samples. Most existing attacks rely on manually created constraints which are inherently limited.
+- **[Bayesian Wavelets: Target-Connected Multiresolution Approximation of Bayesian Networks](https://arxiv.org/abs/2612.50257v1)**  
+  A natural question in the approximation of Bayesian networks is which dependencies to retain and which to discard. We study how the structure of the network affects this choice, both in approximating the joint distribution and in predicting a particular variable. In this paper we introduce Bayesian 
+- **[A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels](https://arxiv.org/abs/2612.50256v1)**  
+  Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Mult
+- **[ReCarve: Exact Unlearning When Shards Are Carved from the Data](https://arxiv.org/abs/2612.50250v1)**  
+  Machine unlearning removes the influence of specific training records from a model. Exact unlearning requires the result to equal a model retrained from scratch without them. To avoid full retraining, sharded methods such as SISA split the data into shards, train one model per shard, and retrain onl
+- **[Gaussian approximation for covariance-mixture posteriors](https://arxiv.org/abs/2612.50244v1)**  
+  We study the joint posterior of a regression mean vector under a Gaussian prior with a fixed number of unknown covariance scales. We identify a spectral ratio that determines the accuracy of both posterior moment matching and the Kass--Steffey Gaussian approximation. Its numerator sums squared resid
+- **[How Much Is Left to Learn? Predicting Model Accuracy Beyond the Learning Curve](https://arxiv.org/abs/2612.50236v1)**  
+  How much would a forecasting model gain from a longer history or more observations per period? We estimate this learning surface from a small labelled pilot. For the population squared bias of ridge regression, we prove a sharp stability exponent for extrapolation. Two such curves can agree to withi
+- **[Cache Complete Cone Prefill for Local-Attention Decoders](https://arxiv.org/abs/2612.50232v1)**  
+  Prefill processes a prompt before generation begins and contributes directly to the time to first token. In decoders with local attention, part of this work affects neither the next token nor any later one. We propose Cache Complete Cone Prefill (C3P), a training- and calibration-free accelerator fo
 
 ## Reddit
 - **[[Reddit fetch failed: 403 Client Error: Blocked for url: https://www.reddit.com/r/MachineLearning/top.json?limit=10&t=day]]()**  
@@ -138,12 +142,12 @@ multi-agent frameworks independently gathering data. However, the multi-agent
   <img alt="" class="webfeedsFeaturedVisual wp-post-image" height="432" src="https://developer-blogs.nvidia.com/wp-content/uploads/2026/03/agentic-ai-enterprise-agents-gtc26-press-1920x1080-1-768x432.png" style="display: block; margin-bottom: 5px; clea
 
 ## GitHub Trending (AI, new repos)
-- **[moysesinsan23/clickup-full-bajaren](https://github.com/moysesinsan23/clickup-full-bajaren)**  
-  ★ 133 — Connect AI assistants to ClickUp and call API operations through a local MCP server.
+- **[unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree)**  
+  ★ 98 — AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
 - **[qwestive-dev/Memesis](https://github.com/qwestive-dev/Memesis)**  
   ★ 12 — A robot trying to be funny.
-- **[unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree)**  
-  ★ 9 — AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
+- **[greenoiahmed9-hub/AION-Community](https://github.com/greenoiahmed9-hub/AION-Community)**  
+  ★ 6 — AION: local-first autonomous AI workspace. Research, memory, agents, software, original games, creative multimedia, office and digital business. Seeking collaborators; transparent testing and privacy 
 - **[zubair13411/EcoSphere-AI-](https://github.com/zubair13411/EcoSphere-AI-)**  
   ★ 5 — EcoSphere AI — Precision Environmental Intelligence Platform EcoSphere AI is a production-grade, full-stack environmental intelligence platform linking field observation, structured verification, hydr
 - **[senithkuruvitage/sentimind-ai](https://github.com/senithkuruvitage/sentimind-ai)**  
@@ -152,9 +156,9 @@ multi-agent frameworks independently gathering data. However, the multi-agent
   ★ 5 — Extensible Unity and ASP.NET Core framework for adaptive educational games
 - **[EhsanShahbazii/messy-jobs-fa](https://github.com/EhsanShahbazii/messy-jobs-fa)**  
   ★ 4 — ترجمه فارسی کامل کتاب شغل‌های به‌هم‌ریخته؛ نسخه وب تعاملی و چاپی به قلم احسان شهبازی
-- **[QianMeixia/VRO](https://github.com/QianMeixia/VRO)**  
-  ★ 3 — VRO · 灯火研究所｜面向授权源码的 AI 安全研究系统。灯火图持续拓展研究视野，缝线师连接散落的线索。这里分享设计思路和中文介绍视频。
-- **[EhsanShahbazii/the-hundred-page-ml-book-fa](https://github.com/EhsanShahbazii/the-hundred-page-ml-book-fa)**  
-  ★ 3 — ترجمه‌ی فارسی، روان و صفحه‌آرایی‌شده‌ی کتاب صدصفحه‌ای یادگیری ماشین اثر آندری بورکوف همراه با تمام شکل‌ها، فرمول‌ها و نسخه‌ی چاپی
-- **[tjamescouch/hair-trigger](https://github.com/tjamescouch/hair-trigger)**  
-  ★ 3 — A browser island artillery game with simulated wind and water, written in sel and played by small vision-language models on WebGPU
+- **[Ramakm/llm-finetuning](https://github.com/Ramakm/llm-finetuning)**  
+  ★ 4 — complete llm fine-tuning notebooks and python files. Best place to learn fine-tuning.
+- **[cagridursun/softwaremanifesto](https://github.com/cagridursun/softwaremanifesto)**  
+  ★ 4 — A shared text by software workers on AI and work: twelve principles in six languages, and its website
+- **[dastyarsaz/community](https://github.com/dastyarsaz/community)**  
+  ★ 3 — Open-source community for AI assistants, agent skills, shared knowledge, MCP tools, and Persian AI innovation.
